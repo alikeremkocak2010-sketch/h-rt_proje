@@ -1,0 +1,34 @@
+div.arkaplan {
+    background-color: black;
+    height: 500px;  
+    width: 950px;
+    margin-left: 550px;
+    margin-top: 100px;
+
+
+
+}
+div.resim1 {
+    margin-top: 50px;
+    margin-left: 50px;
+    float: left;
+
+}
+div.resim2 {
+    margin-top: 50px;
+    margin-right: 50px;
+    float: right;
+
+}
+div.resim3 {
+    margin-top: 100px;
+    
+    margin-bottom: 50px;
+    
+    
+}
+div.ok {
+    margin-bottom: 1000px;
+    
+    
+}
